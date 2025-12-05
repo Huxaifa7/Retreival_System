@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "query": "artificial intelligence machine learning",
+    "description": "Search for AI and ML articles"
+  },
+  {
+    "id": 2,
+    "query": "climate change environment",
+    "description": "Environmental and climate topics"
+  },
+  {
+    "id": 3,
+    "query": "cancer treatment medical research",
+    "description": "Medical research on cancer"
+  },
+  {
+    "id": 4,
+    "query": "quantum computing technology",
+    "description": "Quantum computing advances"
+  },
+  {
+    "id": 5,
+    "query": "electric vehicles Tesla",
+    "description": "Electric vehicle industry"
+  },
+  {
+    "id": 6,
+    "query": "COVID vaccine pandemic",
+    "description": "Pandemic and vaccination"
+  },
+  {
+    "id": 7,
+    "query": "space exploration Mars NASA",
+    "description": "Space missions and discoveries"
+  },
+  {
+    "id": 8,
+    "query": "cybersecurity threats",
+    "description": "Security and cyber threats"
+  },
+  {
+    "id": 9,
+    "query": "renewable energy solar wind",
+    "description": "Renewable energy sources"
+  },
+  {
+    "id": 10,
+    "query": "education reform STEM",
+    "description": "Education and STEM programs"
+  }
+]

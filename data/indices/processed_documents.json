@@ -1,0 +1,52 @@
+[
+  {
+    "id": 0,
+    "title": "Python Programming",
+    "content": "Python is a high-level programming language known for its simplicity and readability.",
+    "metadata": {},
+    "raw_text": "Python Programming\n\nPython is a high-level programming language known for its simplicity and readability.",
+    "tokens": ["python", "high", "level", "programming", "language", "know", "simplicity", "readability"],
+    "lemmas": ["python", "high", "level", "programming", "language", "know", "simplicity", "readability"],
+    "ngrams": ["python high", "high level", "level programming", "programming language"]
+  },
+  {
+    "id": 1,
+    "title": "Machine Learning Basics",
+    "content": "Machine learning is a subset of artificial intelligence that enables systems to learn from data.",
+    "metadata": {},
+    "raw_text": "Machine Learning Basics\n\nMachine learning is a subset of artificial intelligence that enables systems to learn from data.",
+    "tokens": ["machine", "learning", "subset", "artificial", "intelligence", "enable", "system", "learn", "data"],
+    "lemmas": ["machine", "learning", "subset", "artificial", "intelligence", "enable", "system", "learn", "data"],
+    "ngrams": ["machine learning", "learning subset", "artificial intelligence", "intelligence enable"]
+  },
+  {
+    "id": 2,
+    "title": "Data Science Introduction",
+    "content": "Data science combines statistics, programming, and domain knowledge to extract insights from data.",
+    "metadata": {},
+    "raw_text": "Data Science Introduction\n\nData science combines statistics, programming, and domain knowledge to extract insights from data.",
+    "tokens": ["data", "science", "combine", "statistic", "programming", "domain", "knowledge", "extract", "insight", "data"],
+    "lemmas": ["data", "science", "combine", "statistic", "programming", "domain", "knowledge", "extract", "insight", "data"],
+    "ngrams": ["data science", "science combine", "domain knowledge", "extract insight"]
+  },
+  {
+    "id": 3,
+    "title": "Web Development with Python",
+    "content": "Python is widely used for web development with frameworks like Django and Flask.",
+    "metadata": {},
+    "raw_text": "Web Development with Python\n\nPython is widely used for web development with frameworks like Django and Flask.",
+    "tokens": ["python", "widely", "use", "web", "development", "framework", "like", "django", "flask"],
+    "lemmas": ["python", "widely", "use", "web", "development", "framework", "like", "django", "flask"],
+    "ngrams": ["python widely", "web development", "development framework", "django flask"]
+  },
+  {
+    "id": 4,
+    "title": "Natural Language Processing",
+    "content": "Natural language processing enables computers to understand and process human language.",
+    "metadata": {},
+    "raw_text": "Natural Language Processing\n\nNatural language processing enables computers to understand and process human language.",
+    "tokens": ["natural", "language", "processing", "enable", "computer", "understand", "process", "human", "language"],
+    "lemmas": ["natural", "language", "processing", "enable", "computer", "understand", "process", "human", "language"],
+    "ngrams": ["natural language", "language processing", "human language"]
+  }
+]

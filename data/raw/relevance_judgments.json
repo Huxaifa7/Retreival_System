@@ -1,0 +1,119 @@
+[
+  {
+    "query_id": 1,
+    "query": "artificial intelligence machine learning",
+    "relevant_documents": []
+  },
+  {
+    "query_id": 2,
+    "query": "climate change environment",
+    "relevant_documents": [
+      {
+        "doc_id": 16,
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": 3,
+    "query": "cancer treatment medical research",
+    "relevant_documents": [
+      {
+        "doc_id": 3,
+        "relevance": 3
+      },
+      {
+        "doc_id": 9,
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": 4,
+    "query": "quantum computing technology",
+    "relevant_documents": [
+      {
+        "doc_id": 8,
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": 5,
+    "query": "electric vehicles Tesla",
+    "relevant_documents": [
+      {
+        "doc_id": 1,
+        "relevance": 3
+      },
+      {
+        "doc_id": 4,
+        "relevance": 3
+      },
+      {
+        "doc_id": 6,
+        "relevance": 3
+      },
+      {
+        "doc_id": 12,
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": 6,
+    "query": "COVID vaccine pandemic",
+    "relevant_documents": [
+      {
+        "doc_id": 11,
+        "relevance": 2
+      }
+    ]
+  },
+  {
+    "query_id": 7,
+    "query": "space exploration Mars NASA",
+    "relevant_documents": [
+      {
+        "doc_id": 2,
+        "relevance": 3
+      },
+      {
+        "doc_id": 17,
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": 8,
+    "query": "cybersecurity threats",
+    "relevant_documents": []
+  },
+  {
+    "query_id": 9,
+    "query": "renewable energy solar wind",
+    "relevant_documents": [
+      {
+        "doc_id": 5,
+        "relevance": 3
+      },
+      {
+        "doc_id": 14,
+        "relevance": 3
+      },
+      {
+        "doc_id": 15,
+        "relevance": 3
+      },
+      {
+        "doc_id": 19,
+        "relevance": 3
+      }
+    ]
+  },
+  {
+    "query_id": 10,
+    "query": "education reform STEM",
+    "relevant_documents": []
+  }
+]

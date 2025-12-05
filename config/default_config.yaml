@@ -1,0 +1,41 @@
+# Enhanced IR System Configuration
+
+preprocessing:
+  lowercase: true
+  remove_stopwords: true
+  lemmatize: true
+  extract_entities: true
+  ngram_range: [1, 3]
+  stopwords_language: "english"
+
+indexing:
+  use_embeddings: true
+  embedding_model: "all-MiniLM-L6-v2"
+  bm25_k1: 1.5
+  bm25_b: 0.75
+  entity_boost_factor: 1.5
+
+retrieval:
+  default_strategy: "hybrid"
+  top_k: 10
+  rerank_top_n: 20
+
+hybrid_weights:
+  alpha: 0.4  # BM25
+  beta: 0.3   # TF-IDF
+  gamma: 0.3  # Embeddings
+
+evaluation:
+  metrics: ["precision", "recall", "ndcg", "map"]
+  k_values: [5, 10, 20]
+
+paths:
+  raw_data: "data/raw/"
+  processed_data: "data/processed/"
+  indices: "data/indices/"
+  models: "models/"
+  results: "data/results/"
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"

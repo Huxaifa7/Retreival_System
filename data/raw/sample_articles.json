@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "title": "Electric Vehicle Sales Surge in Major Markets",
+    "content": "Electric vehicle adoption accelerated with Tesla, Ford, and General Motors reporting record sales. Government incentives and expanding charging infrastructure are driving consumer interest. Industry analysts predict electric vehicles will comprise 50% of new car sales by 2030.",
+    "author": "Christopher Davis",
+    "category": "Business",
+    "published_date": "2025-09-09",
+    "source": "BusinessInsider",
+    "url": "https://example.com/article/1"
+  },
+  {
+    "id": 2,
+    "title": "Space Exploration Mission Discovers Water on Mars",
+    "content": "NASA's Perseverance rover found evidence of ancient water flows on Mars, suggesting the planet may have once supported life. The discovery includes mineral deposits typically formed in the presence of water. Scientists are analyzing samples to understand Mars' geological history and potential for future colonization.",
+    "author": "Jennifer White",
+    "category": "Science",
+    "published_date": "2025-03-06",
+    "source": "BusinessInsider",
+    "url": "https://example.com/article/2"
+  },
+  {
+    "id": 3,
+    "title": "New Medical Treatment Shows Promise for Cancer Patients",
+    "content": "Researchers at Johns Hopkins University have discovered a novel immunotherapy treatment that shows remarkable results in clinical trials. The treatment harnesses the body's immune system to target cancer cells more effectively. Dr. Michael Brown reported a 70% success rate in early-stage patients.",
+    "author": "David Wilson",
+    "category": "Health",
+    "published_date": "2025-11-28",
+    "source": "BusinessInsider",
+    "url": "https://example.com/article/3"
+  },
+  {
+    "id": 4,
+    "title": "Electric Vehicle Sales Surge in Major Markets",
+    "content": "Electric vehicle adoption accelerated with Tesla, Ford, and General Motors reporting record sales. Government incentives and expanding charging infrastructure are driving consumer interest. Industry analysts predict electric vehicles will comprise 50% of new car sales by 2030.",
+    "author": "Christopher Davis",
+    "category": "Business",
+    "published_date": "2025-10-08",
+    "source": "ScienceDaily",
+    "url": "https://example.com/article/4"
+  },
+  {
+    "id": 5,
+    "title": "Renewable Energy Adoption Accelerates Globally",
+    "content": "Solar and wind power installations reached record levels this year, according to the International Energy Agency. Countries worldwide are investing heavily in renewable infrastructure to meet climate goals. The cost of solar panels has decreased by 80% over the past decade, making clean energy more accessible.",
+    "author": "James Lee",
+    "category": "Environment",
+    "published_date": "2024-12-28",
+    "source": "GlobalTimes",
+    "url": "https://example.com/article/5"
+  },
+  {
+    "id": 6,
+    "title": "Electric Vehicle Sales Surge in Major Markets",
+    "content": "Electric vehicle adoption accelerated with Tesla, Ford, and General Motors reporting record sales. Government incentives and expanding charging infrastructure are driving consumer interest. Industry analysts predict electric vehicles will comprise 50% of new car sales by 2030.",
+    "author": "Christopher Davis",
+    "category": "Business",
+    "published_date": "2025-07-12",
+    "source": "HealthWatch",
+    "url": "https://example.com/article/6"
+  },
+  {
+    "id": 7,
+    "title": "Tech Giant Announces Revolutionary Smartphone",
+    "content": "Apple unveiled its latest iPhone model featuring advanced AI capabilities and improved battery life. The new device includes a neural processing unit that enables real-time language translation and enhanced photography features. Industry analysts predict strong sales in the upcoming quarter.",
+    "author": "Lisa Anderson",
+    "category": "Technology",
+    "published_date": "2025-08-14",
+    "source": "HealthWatch",
+    "url": "https://example.com/article/7"
+  },
+  {
+    "id": 8,
+    "title": "Breakthrough in Quantum Computing Announced",
+    "content": "Google's quantum computing team achieved quantum supremacy by solving a complex problem in minutes that would take classical computers thousands of years. The milestone represents a significant step toward practical quantum applications. IBM and Microsoft are also racing to develop quantum technologies.",
+    "author": "Sarah Martinez",
+    "category": "Technology",
+    "published_date": "2025-08-08",
+    "source": "BusinessInsider",
+    "url": "https://example.com/article/8"
+  },
+  {
+    "id": 9,
+    "title": "New Medical Treatment Shows Promise for Cancer Patients",
+    "content": "Researchers at Johns Hopkins University have discovered a novel immunotherapy treatment that shows remarkable results in clinical trials. The treatment harnesses the body's immune system to target cancer cells more effectively. Dr. Michael Brown reported a 70% success rate in early-stage patients.",
+    "author": "David Wilson",
+    "category": "Health",
+    "published_date": "2025-07-10",
+    "source": "ScienceDaily",
+    "url": "https://example.com/article/9"
+  },
+  {
+    "id": 10,
+    "title": "Archaeological Discovery Reveals Ancient Civilization",
+    "content": "Archaeologists uncovered ruins of a previously unknown civilization in the Amazon rainforest. The site includes sophisticated irrigation systems and architectural structures dating back 3,000 years. The discovery challenges existing theories about pre-Columbian societies in South America.",
+    "author": "Patricia Wilson",
+    "category": "Science",
+    "published_date": "2025-04-26",
+    "source": "HealthWatch",
+    "url": "https://example.com/article/10"
+  },
+  {
+    "id": 11,
+    "title": "Global Pandemic Response Improves with New Vaccine",
+    "content": "Pharmaceutical companies developed an effective vaccine against the latest viral outbreak. Clinical trials showed 95% efficacy with minimal side effects. The World Health Organization approved emergency use, and distribution began in high-risk regions. Public health officials urge widespread vaccination.",
+    "author": "Thomas Anderson",
+    "category": "Health",
+    "published_date": "2025-04-19",
+    "source": "BusinessInsider",
+    "url": "https://example.com/article/11"
+  },
+  {
+    "id": 12,
+    "title": "Electric Vehicle Sales Surge in Major Markets",
+    "content": "Electric vehicle adoption accelerated with Tesla, Ford, and General Motors reporting record sales. Government incentives and expanding charging infrastructure are driving consumer interest. Industry analysts predict electric vehicles will comprise 50% of new car sales by 2030.",
+    "author": "Christopher Davis",
+    "category": "Business",
+    "published_date": "2025-08-07",
+    "source": "TechNews",
+    "url": "https://example.com/article/12"
+  },
+  {
+    "id": 13,
+    "title": "Archaeological Discovery Reveals Ancient Civilization",
+    "content": "Archaeologists uncovered ruins of a previously unknown civilization in the Amazon rainforest. The site includes sophisticated irrigation systems and architectural structures dating back 3,000 years. The discovery challenges existing theories about pre-Columbian societies in South America.",
+    "author": "Patricia Wilson",
+    "category": "Science",
+    "published_date": "2025-04-09",
+    "source": "HealthWatch",
+    "url": "https://example.com/article/13"
+  },
+  {
+    "id": 14,
+    "title": "Renewable Energy Adoption Accelerates Globally",
+    "content": "Solar and wind power installations reached record levels this year, according to the International Energy Agency. Countries worldwide are investing heavily in renewable infrastructure to meet climate goals. The cost of solar panels has decreased by 80% over the past decade, making clean energy more accessible.",
+    "author": "James Lee",
+    "category": "Environment",
+    "published_date": "2025-08-10",
+    "source": "HealthWatch",
+    "url": "https://example.com/article/14"
+  },
+  {
+    "id": 15,
+    "title": "Renewable Energy Adoption Accelerates Globally",
+    "content": "Solar and wind power installations reached record levels this year, according to the International Energy Agency. Countries worldwide are investing heavily in renewable infrastructure to meet climate goals. The cost of solar panels has decreased by 80% over the past decade, making clean energy more accessible.",
+    "author": "James Lee",
+    "category": "Environment",
+    "published_date": "2025-09-08",
+    "source": "BusinessInsider",
+    "url": "https://example.com/article/15"
+  },
+  {
+    "id": 16,
+    "title": "Climate Change Summit Reaches Historic Agreement",
+    "content": "World leaders gathered in Paris to address climate change concerns. The summit resulted in a landmark agreement to reduce carbon emissions by 50% over the next decade. Environmental organizations praised the commitment, while industry groups expressed concerns about implementation costs.",
+    "author": "Emily Chen",
+    "category": "Environment",
+    "published_date": "2025-03-21",
+    "source": "ScienceDaily",
+    "url": "https://example.com/article/16"
+  },
+  {
+    "id": 17,
+    "title": "Space Exploration Mission Discovers Water on Mars",
+    "content": "NASA's Perseverance rover found evidence of ancient water flows on Mars, suggesting the planet may have once supported life. The discovery includes mineral deposits typically formed in the presence of water. Scientists are analyzing samples to understand Mars' geological history and potential for future colonization.",
+    "author": "Jennifer White",
+    "category": "Science",
+    "published_date": "2025-10-25",
+    "source": "HealthWatch",
+    "url": "https://example.com/article/17"
+  },
+  {
+    "id": 18,
+    "title": "Tech Giant Announces Revolutionary Smartphone",
+    "content": "Apple unveiled its latest iPhone model featuring advanced AI capabilities and improved battery life. The new device includes a neural processing unit that enables real-time language translation and enhanced photography features. Industry analysts predict strong sales in the upcoming quarter.",
+    "author": "Lisa Anderson",
+    "category": "Technology",
+    "published_date": "2025-09-10",
+    "source": "TechNews",
+    "url": "https://example.com/article/18"
+  },
+  {
+    "id": 19,
+    "title": "Renewable Energy Adoption Accelerates Globally",
+    "content": "Solar and wind power installations reached record levels this year, according to the International Energy Agency. Countries worldwide are investing heavily in renewable infrastructure to meet climate goals. The cost of solar panels has decreased by 80% over the past decade, making clean energy more accessible.",
+    "author": "James Lee",
+    "category": "Environment",
+    "published_date": "2024-12-19",
+    "source": "BusinessInsider",
+    "url": "https://example.com/article/19"
+  },
+  {
+    "id": 20,
+    "title": "Archaeological Discovery Reveals Ancient Civilization",
+    "content": "Archaeologists uncovered ruins of a previously unknown civilization in the Amazon rainforest. The site includes sophisticated irrigation systems and architectural structures dating back 3,000 years. The discovery challenges existing theories about pre-Columbian societies in South America.",
+    "author": "Patricia Wilson",
+    "category": "Science",
+    "published_date": "2025-03-16",
+    "source": "HealthWatch",
+    "url": "https://example.com/article/20"
+  }
+]

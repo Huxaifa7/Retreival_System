@@ -1,0 +1,37 @@
+[
+  {
+    "id": 0,
+    "title": "Python Programming",
+    "content": "Python is a high-level programming language known for its simplicity and readability.",
+    "metadata": {},
+    "raw_text": "Python Programming\n\nPython is a high-level programming language known for its simplicity and readability."
+  },
+  {
+    "id": 1,
+    "title": "Machine Learning Basics",
+    "content": "Machine learning is a subset of artificial intelligence that enables systems to learn from data.",
+    "metadata": {},
+    "raw_text": "Machine Learning Basics\n\nMachine learning is a subset of artificial intelligence that enables systems to learn from data."
+  },
+  {
+    "id": 2,
+    "title": "Data Science Introduction",
+    "content": "Data science combines statistics, programming, and domain knowledge to extract insights from data.",
+    "metadata": {},
+    "raw_text": "Data Science Introduction\n\nData science combines statistics, programming, and domain knowledge to extract insights from data."
+  },
+  {
+    "id": 3,
+    "title": "Web Development with Python",
+    "content": "Python is widely used for web development with frameworks like Django and Flask.",
+    "metadata": {},
+    "raw_text": "Web Development with Python\n\nPython is widely used for web development with frameworks like Django and Flask."
+  },
+  {
+    "id": 4,
+    "title": "Natural Language Processing",
+    "content": "Natural language processing enables computers to understand and process human language.",
+    "metadata": {},
+    "raw_text": "Natural Language Processing\n\nNatural language processing enables computers to understand and process human language."
+  }
+]
